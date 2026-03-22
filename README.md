@@ -6,7 +6,7 @@ A simple and interactive Travel Packing List app built with **React** to help us
 
 ## 🚀 Live Demo
 
-👉 [View Live Demo](https://your-demo-link.vercel.app)
+👉 [View Live Demo](https://bahaamedhat1.github.io/Travel-List-React-App/)
 
 ---
 
@@ -77,15 +77,6 @@ src/
 npm install
 npm start
 ```
-
----
-
-## 💡 Future Improvements
-
-- Save data in Local Storage
-- Add edit item feature
-- Add drag & drop sorting
-- Improve UI/UX
 
 ---
 
